@@ -1,0 +1,5 @@
+# Copy this file to vars.tfvars and fill in your real values.
+# vars.tfvars itself is gitignored so environment-specific values stay out of git.
+GOOGLE_PROJECT = "my-gcp-project-id"
+GOOGLE_REGION  = "us-central1-c"
+GKE_NUM_NODES  = 2
